@@ -1,0 +1,15 @@
+C:\Users\ASUS\source\repos\ConsoleApp2\ConsoleApp2\bin\Debug\net10.0\assignment 5.exe
+C:\Users\ASUS\source\repos\ConsoleApp2\ConsoleApp2\bin\Debug\net10.0\assignment 5.deps.json
+C:\Users\ASUS\source\repos\ConsoleApp2\ConsoleApp2\bin\Debug\net10.0\assignment 5.runtimeconfig.json
+C:\Users\ASUS\source\repos\ConsoleApp2\ConsoleApp2\bin\Debug\net10.0\assignment 5.dll
+C:\Users\ASUS\source\repos\ConsoleApp2\ConsoleApp2\bin\Debug\net10.0\assignment 5.pdb
+C:\Users\ASUS\source\repos\ConsoleApp2\ConsoleApp2\obj\Debug\net10.0\assignment 5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\source\repos\ConsoleApp2\ConsoleApp2\obj\Debug\net10.0\assignment 5.AssemblyInfoInputs.cache
+C:\Users\ASUS\source\repos\ConsoleApp2\ConsoleApp2\obj\Debug\net10.0\assignment 5.AssemblyInfo.cs
+C:\Users\ASUS\source\repos\ConsoleApp2\ConsoleApp2\obj\Debug\net10.0\assignment 5.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\source\repos\ConsoleApp2\ConsoleApp2\obj\Debug\net10.0\assignment 5.dll
+C:\Users\ASUS\source\repos\ConsoleApp2\ConsoleApp2\obj\Debug\net10.0\refint\assignment 5.dll
+C:\Users\ASUS\source\repos\ConsoleApp2\ConsoleApp2\obj\Debug\net10.0\assignment 5.pdb
+C:\Users\ASUS\source\repos\ConsoleApp2\ConsoleApp2\obj\Debug\net10.0\assignment 5.genruntimeconfig.cache
+C:\Users\ASUS\source\repos\ConsoleApp2\ConsoleApp2\obj\Debug\net10.0\ref\assignment 5.dll
+C:\Users\ASUS\source\repos\ConsoleApp2\ConsoleApp2\obj\Debug\net10.0\assignme.C29B9D67.Up2Date
